@@ -1,16 +1,26 @@
-## Hi there 👋
+### Olá! 👋 Eu sou a Ludmila (mas pode me chamar de Lud).
 
-<!--
-**ludsilva/ludsilva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou CloudOps, com foco em confiabilidade, automação e boas práticas de engenharia de infraestrutura.
 
-Here are some ideas to get you started:
+Atuo com ambientes em nuvem e Kubernetes, aplicando conceitos de DevOps e SRE para garantir estabilidade, observabilidade e evolução contínua dos ambientes que gerencio.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho base sólida em infraestrutura (Linux, Windows, redes e serviços corporativos) e venho direcionando minha atuação para arquitetura em nuvem, Infraestrutura como Código e cultura DevOps.
+
+---
+
+## 🎓 Estudos
+
+- 🎓 Pós-graduação concluída em Computação em Nuvem pela PUC MG
+- 🚀 Alunado [PICK 2025](https://linuxtips.io/pick/) da LinuxTips
+
+---
+
+## 🛠️ Tecnologias & Ferramentas
+
+- AWS
+- Kubernetes
+- Terraform
+- Docker
+- Linux
+- GitHub Actions
+- Observabilidade (Prometheus, Grafana, Zabbix)
