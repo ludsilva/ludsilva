@@ -11,7 +11,7 @@ Tenho base sólida em infraestrutura (Linux, Windows, redes e serviços corporat
 ## 🎓 Estudos
 
 - 🎓 Pós-graduação concluída em Computação em Nuvem pela PUC MG
-- 🚀 Alunado [PICK 2025](https://linuxtips.io/pick/) da LinuxTips
+- 🚀 Aluna do [PICK 2025](https://linuxtips.io/pick/) da LinuxTips
 
 ---
 
